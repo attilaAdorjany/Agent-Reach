@@ -12,3 +12,7 @@ build/
 # Claude Code personal permission settings — local only, never commit
 .claude/settings.local.json
 uv.lock
+
+# Race Phase1 APK receipt (keep python dist/ ignored)
+!dist/
+!dist/gozer-phase1-v0.1-debug.apk
